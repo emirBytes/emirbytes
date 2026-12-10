@@ -15,3 +15,7 @@
 ![Node-RED](https://img.shields.io/badge/Node--RED-8F0000?logo=nodered&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![IEC 60870-5-101](https://img.shields.io/badge/IEC-60870--5--101-00599C)
+![IEC 60870-5-104](https://img.shields.io/badge/IEC-60870--5--104-0077B5)
+![DNP3](https://img.shields.io/badge/Protocol-DNP3-6A5ACD)
+![Modbus](https://img.shields.io/badge/Protocol-Modbus-009688)
