@@ -19,3 +19,4 @@
 ![IEC 60870-5-104](https://img.shields.io/badge/IEC-60870--5--104-0077B5)
 ![DNP3](https://img.shields.io/badge/Protocol-DNP3-6A5ACD)
 ![Modbus](https://img.shields.io/badge/Protocol-Modbus-009688)
+[![OpenCode](https://img.shields.io/badge/OpenCode-AI_Coding_Agent-black?style=for-the-badge&logo=opencode&logoColor=white)](https://opencode.ai/)
